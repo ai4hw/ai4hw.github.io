@@ -273,7 +273,13 @@
 					>
 						<Card.Content class="flex flex-col p-0">
 							<p class="text-lg sm:text-xl">
-								Deadline: <span class="font-bold text-accent-foreground">02-11-2026 AoE</span>
+								Deadline:
+								<span class="text-muted-foreground line-through">02-11-2026</span>
+								<span class="font-bold text-accent-foreground">30-11-2026 AoE</span>
+								<span
+									class="ml-1 rounded-full bg-accent px-2 py-0.5 align-middle text-xs font-semibold uppercase tracking-wide text-accent-foreground sm:text-sm"
+									>Extended</span
+								>
 							</p>
 							<p class="text-sm text-muted-foreground sm:text-base">No formal proceedings.</p>
 						</Card.Content>
