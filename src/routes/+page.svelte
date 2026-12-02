@@ -93,8 +93,8 @@
 						</Card.Content>
 					</Card.Root>
 				</div>
-				<Button size="lg" href="#cfp" class="w-fit sm:py-6 sm:text-lg"
-					>Call for Presentations</Button
+				<Button size="lg" href="#program" class="w-fit sm:py-6 sm:text-lg"
+					>Workshop Program</Button
 				>
 			</div>
 		</div>
@@ -272,32 +272,15 @@
 						class="flex flex-col gap-4 border border-accent p-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 sm:py-4"
 					>
 						<Card.Content class="flex flex-col p-0">
-							<p class="text-lg sm:text-xl">
-								Deadline:
-								<span class="text-muted-foreground line-through">02-11-2026</span>
-								<span class="font-bold text-accent-foreground">30-11-2026 AoE</span>
-								<span
-									class="ml-1 rounded-full bg-accent px-2 py-0.5 align-middle text-xs font-semibold uppercase tracking-wide text-accent-foreground sm:text-sm"
-									>Extended</span
-								>
+							<p class="text-lg font-bold sm:text-xl">Submissions are now closed</p>
+							<p class="text-sm text-muted-foreground sm:text-base">
+								The deadline was 30-11-2026 AoE.
 							</p>
-							<p class="text-sm text-muted-foreground sm:text-base">No formal proceedings.</p>
 						</Card.Content>
-						<Button
-							href="https://easychair.org/conferences/?conf=ai4hw2027"
-							target="_blank"
-							rel="noopener noreferrer"
-							class="w-fit sm:text-lg"
-						>
-							Submit
-						</Button>
 					</Card.Root>
 					<p class="text-sm text-muted-foreground sm:text-base">
-						Accepted contributions include a 5 minute presentation followed by discussion. Submit a
-						one-page PDF abstract with the title, presenter name(s), affiliation, and a short
-						description of the challenge, insight, or lesson you would like to discuss. No template
-						is required. All presenters and participants must register for the HiPEAC conference to
-						attend.
+						Accepted contributions include a 5 minute presentation followed by discussion. All
+						presenters and participants must register for the HiPEAC conference to attend.
 					</p>
 				</div>
 			</div>
