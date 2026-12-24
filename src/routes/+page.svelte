@@ -83,7 +83,7 @@
 					<Card.Root class="shrink-0 border border-accent p-4 sm:min-w-48 sm:px-6 sm:py-4">
 						<Card.Content class="flex flex-col gap-1 p-0">
 							<p class="text-lg font-bold whitespace-nowrap sm:text-xl">January 18</p>
-							<p class="text-sm text-muted-foreground sm:text-base">14:00 - 17:00</p>
+							<p class="text-sm text-muted-foreground sm:text-base">14:00 - 17:30</p>
 						</Card.Content>
 					</Card.Root>
 					<Card.Root class="border border-accent p-4 sm:min-w-48 sm:px-6 sm:py-4">
@@ -93,9 +93,7 @@
 						</Card.Content>
 					</Card.Root>
 				</div>
-				<Button size="lg" href="#program" class="w-fit sm:py-6 sm:text-lg"
-					>Workshop Program</Button
-				>
+				<Button size="lg" href="#program" class="w-fit sm:py-6 sm:text-lg">Workshop Program</Button>
 			</div>
 		</div>
 		<div id="about" class="border-b border-accent">
@@ -293,92 +291,204 @@
 						<Timeline.Indicator></Timeline.Indicator>
 						<Timeline.Content class="gap-4">
 							<div class="flex flex-col gap-1">
+								<p class="text-sm font-semibold text-accent-foreground sm:text-base">
+									14:00 – 14:10
+								</p>
+								<p class="text-lg font-semibold sm:text-xl">Opening</p>
+								<p class="text-sm text-muted-foreground sm:text-base">
+									Leonel Sousa • INESC-ID, Portugal
+								</p>
+							</div>
+						</Timeline.Content>
+					</Timeline.Item>
+					<Timeline.Item>
+						<Timeline.Indicator></Timeline.Indicator>
+						<Timeline.Content class="gap-4">
+							<div class="flex flex-col gap-1">
+								<p class="text-sm font-semibold text-accent-foreground sm:text-base">
+									14:10 – 14:50
+								</p>
 								<p class="text-lg font-semibold sm:text-xl">
 									Open Flows, Better Models: Why AI for Hardware Needs Open-Source EDA
 								</p>
-								<a href="#christian-pilato">
-									<p class="text-sm text-muted-foreground sm:text-base">Christian Pilato • TBA</p>
-								</a>
+								<a href="#christian-pilato" class="w-fit"
+									><p class="text-sm text-muted-foreground sm:text-base">
+										Christian Pilato • PoliMi, Italy
+									</p></a
+								>
 							</div>
-							<p class="text-base sm:text-justify sm:text-lg">
-								Machine learning, including large language models, is increasingly being applied
-								across the hardware design flow, from high-level synthesis to physical
-								implementation. Building better models requires diverse training data, reliable
-								feedback from design tools, and the ability to generalize across designs and
-								technologies. This talk argues that open-source EDA provides essential
-								infrastructure for meeting these needs. Open tools, designs, and PDKs can support
-								systematic generation of datasets spanning multiple abstraction levels and enable
-								tool feedback to guide model training and refinement. They also allow researchers to
-								explore how tool versions, configurations, and target technologies affect design
-								outcomes, helping develop models that remain effective beyond a single experimental
-								setup. Reproducible flows provide a common basis for measuring these improvements.
-								The talk will discuss open challenges in data quality, scalability, and transfer to
-								industrial flows, highlighting the role of European open-source EDA initiatives.
-							</p>
+							<details>
+								<summary
+									class="w-fit cursor-pointer text-sm font-medium text-accent-foreground sm:text-base"
+									>Abstract</summary
+								>
+								<p class="mt-2 text-base sm:text-justify sm:text-lg">
+									Machine learning, including large language models, is increasingly being applied
+									across the hardware design flow, from high-level synthesis to physical
+									implementation. Building better models requires diverse training data, reliable
+									feedback from design tools, and the ability to generalize across designs and
+									technologies. This talk argues that open-source EDA provides essential
+									infrastructure for meeting these needs. Open tools, designs, and PDKs can support
+									systematic generation of datasets spanning multiple abstraction levels and enable
+									tool feedback to guide model training and refinement. They also allow researchers
+									to explore how tool versions, configurations, and target technologies affect
+									design outcomes, helping develop models that remain effective beyond a single
+									experimental setup. Reproducible flows provide a common basis for measuring these
+									improvements. The talk will discuss open challenges in data quality, scalability,
+									and transfer to industrial flows, highlighting the role of European open-source
+									EDA initiatives.
+								</p>
+							</details>
 						</Timeline.Content>
 					</Timeline.Item>
 					<Timeline.Item>
 						<Timeline.Indicator></Timeline.Indicator>
 						<Timeline.Content class="gap-4">
 							<div class="flex flex-col gap-1">
+								<p class="text-sm font-semibold text-accent-foreground sm:text-base">
+									14:50 – 15:30
+								</p>
 								<p class="text-lg font-semibold sm:text-xl">
 									Multi-Scaled Simulations and Modelling of Novel Materials and Electronic Devices
 								</p>
-								<a href="#vihar-georgiev">
-									<p class="text-sm text-muted-foreground sm:text-base">Vihar Georgiev • TBA</p>
-								</a>
+								<a href="#vihar-georgiev" class="w-fit"
+									><p class="text-sm text-muted-foreground sm:text-base">
+										Vihar Georgiev • University of Glasgow, UK
+									</p></a
+								>
 							</div>
-							<p class="text-base sm:text-justify sm:text-lg">
-								Recently, interest in electronic, magnetic and optical materials based on inorganic
-								and organic nano-materials has increased significantly. Such new materials and novel
-								device architectures have the potential to bring the technology beyond the Moore
-								era. The most time-efficient and cost-effective approach to finding the best
-								materials and devices for specific applications is to perform modelling and
-								simulations. In this talk, I will present exciting research carried out by my
-								research group, DeepNano, in the fields of biosensors, molecular electronics,
-								superconducting qubits and the variability of nano-scale transistors to show the
-								importance of material modelling and device simulations not only in academia but
-								also in the industry. Our main aim is to establish a link between the material
-								properties, device architecture and performance using hierarchical, multi-scaled
-								simulation modelling. For example, to evaluate the performance of superconducting
-								qubits, we have developed a simulation flow that links the atomistic simulations
-								with a three-dimensional (3D) numerical device simulator. Also, to simulate the
-								electrical and optical response of biosensors, we have combined analytical and
-								machine learning (ML) methods in a unified simulation framework. In this way, the
-								computation flows and numerical methods developed in my research group can evaluate
-								the material properties and device performance of various heterogeneous devices and
-								systems.
-							</p>
+							<details>
+								<summary
+									class="w-fit cursor-pointer text-sm font-medium text-accent-foreground sm:text-base"
+									>Abstract</summary
+								>
+								<p class="mt-2 text-base sm:text-justify sm:text-lg">
+									Recently, interest in electronic, magnetic and optical materials based on
+									inorganic and organic nano-materials has increased significantly. Such new
+									materials and novel device architectures have the potential to bring the
+									technology beyond the Moore era. The most time-efficient and cost-effective
+									approach to finding the best materials and devices for specific applications is to
+									perform modelling and simulations. In this talk, I will present exciting research
+									carried out by my research group, DeepNano, in the fields of biosensors, molecular
+									electronics, superconducting qubits and the variability of nano-scale transistors
+									to show the importance of material modelling and device simulations not only in
+									academia but also in the industry. Our main aim is to establish a link between the
+									material properties, device architecture and performance using hierarchical,
+									multi-scaled simulation modelling. For example, to evaluate the performance of
+									superconducting qubits, we have developed a simulation flow that links the
+									atomistic simulations with a three-dimensional (3D) numerical device simulator.
+									Also, to simulate the electrical and optical response of biosensors, we have
+									combined analytical and machine learning (ML) methods in a unified simulation
+									framework. In this way, the computation flows and numerical methods developed in
+									my research group can evaluate the material properties and device performance of
+									various heterogeneous devices and systems.
+								</p>
+							</details>
 						</Timeline.Content>
 					</Timeline.Item>
 					<Timeline.Item>
 						<Timeline.Indicator></Timeline.Indicator>
 						<Timeline.Content class="gap-4">
 							<div class="flex flex-col gap-1">
-								<p class="text-lg font-semibold sm:text-xl">
-									AI/ML-Driven Design of RF and mm-Wave Circuits and Systems: Advances and Future
-									Trends
+								<p class="text-sm font-semibold text-accent-foreground sm:text-base">
+									15:30 – 16:00
 								</p>
-								<a href="#fabio-passos">
-									<p class="text-sm text-muted-foreground sm:text-base">Fábio Passos • TBA</p>
-								</a>
+								<p class="text-lg font-semibold sm:text-xl">Coffee break</p>
 							</div>
-							<p class="text-base sm:text-justify sm:text-lg">
-								The growing complexity of hardware systems for next-generation wireless
-								communication, sensing, and satellite applications is challenging traditional design
-								methodologies. Artificial intelligence (AI) and machine learning (ML) are emerging
-								as key enablers for accelerating hardware development, reducing design effort, and
-								improving design efficiency. In particular, RF and millimeter-wave circuits pose
-								unique challenges due to their nonlinearities, large design spaces, expensive
-								electromagnetic simulations, and sensitivity to process, voltage, and temperature
-								variations. This talk reviews recent advances in AI/ML-driven design methodologies
-								for RF and mm-Wave circuits and systems, covering device modeling, passive device
-								synthesis, electromagnetic-aware optimization, circuit sizing, layout generation,
-								and system-level co-design. Using RF and mm-Wave design as a representative case
-								study, the talk discusses how AI can be integrated across the hardware design flow
-								and highlights emerging trends toward end-to-end and autonomous design environments,
-								as well as the key challenges and opportunities ahead.
-							</p>
+						</Timeline.Content>
+					</Timeline.Item>
+					<Timeline.Item>
+						<Timeline.Indicator></Timeline.Indicator>
+						<Timeline.Content class="gap-4">
+							<div class="flex flex-col gap-1">
+								<p class="text-sm font-semibold text-accent-foreground sm:text-base">
+									16:00 – 16:40
+								</p>
+								<p class="text-lg font-semibold sm:text-xl">Short presentations</p>
+							</div>
+							<ul class="flex flex-col gap-3">
+								<li>
+									<p class="text-base font-medium sm:text-lg">
+										A-DECA: AI-Assisted Automated Multi-Objective Design Space Exploration for
+										Computing Architectures
+									</p>
+									<p class="text-sm text-muted-foreground sm:text-base">
+										Lilia Zaourar • CEA List, France
+									</p>
+								</li>
+								<li>
+									<p class="text-base font-medium sm:text-lg">
+										KI4HLS: Domain Knowledge and AI-Assisted Verification for FPGA High-Level
+										Synthesis
+									</p>
+									<p class="text-sm text-muted-foreground sm:text-base">
+										Jens Hagemeyer • Bielefeld University, Germany
+									</p>
+								</li>
+								<li>
+									<p class="text-base font-medium sm:text-lg">
+										Closing the Loop: AI-Assisted Design of SubVT Standard-Cell Libraries
+									</p>
+									<p class="text-sm text-muted-foreground sm:text-base">
+										Jens Hagemeyer • Bielefeld University, Germany
+									</p>
+								</li>
+							</ul>
+						</Timeline.Content>
+					</Timeline.Item>
+					<Timeline.Item>
+						<Timeline.Indicator></Timeline.Indicator>
+						<Timeline.Content class="gap-4">
+							<div class="flex flex-col gap-1">
+								<p class="text-sm font-semibold text-accent-foreground sm:text-base">
+									16:40 – 17:25
+								</p>
+								<p class="text-lg font-semibold sm:text-xl">Panel discussion</p>
+							</div>
+							<ul class="flex flex-col gap-3">
+								<li>
+									<p class="text-base font-medium sm:text-lg">Fábio Passos</p>
+									<p class="text-sm text-muted-foreground sm:text-base">
+										INESC-ID, IST, Celera Semiconductor
+									</p>
+								</li>
+								<li>
+									<p class="text-base font-medium sm:text-lg">Christian Pilato</p>
+									<p class="text-sm text-muted-foreground sm:text-base">PoliMi, Italy</p>
+								</li>
+								<li>
+									<p class="text-base font-medium sm:text-lg">Vihar Georgiev</p>
+									<p class="text-sm text-muted-foreground sm:text-base">
+										University of Glasgow, UK
+									</p>
+								</li>
+								<li>
+									<p class="text-base font-medium sm:text-lg">Leonel Sousa</p>
+									<p class="text-sm text-muted-foreground sm:text-base">
+										Moderator • INESC-ID, Portugal
+									</p>
+								</li>
+								<li>
+									<p class="text-base font-medium sm:text-lg">Pedro Trancoso</p>
+									<p class="text-sm text-muted-foreground sm:text-base">
+										Moderator • Chalmers, Sweden
+									</p>
+								</li>
+							</ul>
+						</Timeline.Content>
+					</Timeline.Item>
+					<Timeline.Item>
+						<Timeline.Indicator></Timeline.Indicator>
+						<Timeline.Content class="gap-4">
+							<div class="flex flex-col gap-1">
+								<p class="text-sm font-semibold text-accent-foreground sm:text-base">
+									17:25 – 17:30
+								</p>
+								<p class="text-lg font-semibold sm:text-xl">Closing</p>
+								<p class="text-sm text-muted-foreground sm:text-base">
+									Pedro Trancoso • Chalmers, Sweden
+								</p>
+							</div>
 						</Timeline.Content>
 					</Timeline.Item>
 				</Timeline.Root>
